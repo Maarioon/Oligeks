@@ -1,0 +1,8 @@
+[2026-02-09T13:25:06.427Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-02-09T13:25:06.489Z] [INFO] Lollms VS Coder is now active!
+[2026-02-09T13:25:37.514Z] [INFO] LollmsAPI Initialized. BaseURL: http://localhost:9642, Backend: lollms
+[2026-02-09T13:25:37.958Z] [INFO] [getModels] Called. URL: http://localhost:9642, Force: true
+[2026-02-09T13:25:37.978Z] [INFO] [getModels] Requesting: http://localhost:9642/v1/models
+[2026-02-09T13:25:40.333Z] [WARN] [getModels] Primary fetch failed: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+[2026-02-09T13:25:40.333Z] [INFO] [getModels] Trying fallback: http://localhost:9642/api/tags
+[2026-02-09T13:25:46.012Z] [ERROR] [getModels] Final Error: request to http://localhost:9642/api/tags failed, reason: connect ECONNREFUSED 127.0.0.1:9642

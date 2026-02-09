@@ -1,0 +1,148 @@
+[2026-01-29T09:26:52.349Z] [INFO] Logging initialized. Log file: /home/irom/Oligiks/.lollms/lollms_vscode.log
+[2026-01-29T09:26:52.350Z] [INFO] Lollms VS Coder is now active!
+[2026-01-29T09:26:57.005Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-29T09:26:57.714Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.74/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-01-29T10:33:10.807Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-01-29T10:33:10.843Z] [INFO] Lollms VS Coder is now active!
+[2026-01-29T10:33:25.033Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-29T10:33:27.044Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-01-29T12:31:49.658Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-01-29T12:31:49.699Z] [INFO] Lollms VS Coder is now active!
+[2026-01-29T12:31:51.943Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-29T12:31:52.304Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-01-29T12:35:39.582Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-01-29T12:35:39.635Z] [INFO] Lollms VS Coder is now active!
+[2026-01-29T12:35:44.205Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-29T12:35:44.937Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-01-29T12:42:04.456Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-01-29T12:42:04.516Z] [INFO] Lollms VS Coder is now active!
+[2026-01-29T12:42:07.381Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-29T12:42:07.970Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-01-29T13:01:05.148Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-01-29T13:01:05.219Z] [INFO] Lollms VS Coder is now active!
+[2026-01-29T13:01:09.840Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-29T13:01:10.227Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-01-29T13:19:02.436Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-01-29T13:19:03.330Z] [INFO] Lollms VS Coder is now active!
+[2026-01-29T13:19:14.865Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-29T13:19:16.152Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-01-30T08:29:13.721Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-01-30T08:29:13.859Z] [INFO] Lollms VS Coder is now active!
+[2026-01-30T08:29:34.317Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-30T08:29:35.740Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-01-30T09:53:32.066Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-01-30T09:53:32.177Z] [INFO] Lollms VS Coder is now active!
+[2026-01-30T09:54:36.641Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-30T09:54:37.988Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-01-31T03:29:52.493Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-01-31T03:29:52.538Z] [INFO] Lollms VS Coder is now active!
+[2026-01-31T03:29:59.515Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-01-31T03:30:00.586Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-02-02T08:35:26.461Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-02-02T08:35:26.487Z] [INFO] Lollms VS Coder is now active!
+[2026-02-02T08:35:31.213Z] [INFO] Fetching models from http://localhost:9642 (Force: true, Backend: lollms)
+[2026-02-02T08:35:34.201Z] [ERROR] Error fetching models from http://localhost:9642/v1/models
+FetchError: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+    at ClientRequest.<anonymous> (/home/irom/.vscode/extensions/parisneo.lollms-vs-coder-0.5.78/out/extension.js:1:307451)
+    at ClientRequest.emit (node:events:517:28)
+    at Socket.socketErrorListener (node:_http_client:501:9)
+    at Socket.emit (node:events:517:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+[2026-02-02T09:55:43.767Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-02-02T09:55:43.839Z] [INFO] Lollms VS Coder is now active!
+[2026-02-02T09:55:57.198Z] [INFO] LollmsAPI Initialized. BaseURL: http://localhost:9642, Backend: lollms
+[2026-02-02T09:55:57.540Z] [INFO] [getModels] Called. URL: http://localhost:9642, Force: true
+[2026-02-02T09:55:57.542Z] [INFO] [getModels] Requesting: http://localhost:9642/v1/models
+[2026-02-02T09:55:58.033Z] [WARN] [getModels] Primary fetch failed: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+[2026-02-02T09:55:58.047Z] [INFO] [getModels] Trying fallback: http://localhost:9642/api/tags
+[2026-02-02T09:55:58.140Z] [ERROR] [getModels] Final Error: request to http://localhost:9642/api/tags failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+[2026-02-03T08:15:08.591Z] [INFO] Logging initialized. Log file: /home/irom/Oligeks/.lollms/lollms_vscode.log
+[2026-02-03T08:15:08.626Z] [INFO] Lollms VS Coder is now active!
+[2026-02-03T08:15:16.014Z] [INFO] LollmsAPI Initialized. BaseURL: http://localhost:9642, Backend: lollms
+[2026-02-03T08:15:16.259Z] [INFO] [getModels] Called. URL: http://localhost:9642, Force: true
+[2026-02-03T08:15:16.267Z] [INFO] [getModels] Requesting: http://localhost:9642/v1/models
+[2026-02-03T08:15:16.956Z] [WARN] [getModels] Primary fetch failed: request to http://localhost:9642/v1/models failed, reason: connect ECONNREFUSED 127.0.0.1:9642
+[2026-02-03T08:15:16.966Z] [INFO] [getModels] Trying fallback: http://localhost:9642/api/tags
+[2026-02-03T08:15:17.960Z] [ERROR] [getModels] Final Error: request to http://localhost:9642/api/tags failed, reason: connect ECONNREFUSED 127.0.0.1:9642
